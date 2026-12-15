@@ -1,2 +1,0 @@
-# Sayba Kamal Orni — Portfolio
-
